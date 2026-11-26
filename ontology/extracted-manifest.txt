@@ -1,0 +1,494 @@
+FILE references/CR-SVG2-20261006.html
+SECTIONS
+Overview-pagetitle		Scalable Vector Graphics (SVG) 2
+abstract	Overview-pagetitle	Abstract
+status	Overview-pagetitle	Status of This Document
+Overview-fulltoc	Overview-pagetitle	Table of Contents
+Overview-Acknowledgments	Overview-pagetitle	Acknowledgments
+chapter-intro		Chapter 1: Introduction
+intro-Contents	chapter-intro	Contents
+intro-AboutSVG	chapter-intro	1.1. About SVG  
+intro-W3CCompatibility	chapter-intro	1.2. Compatibility with other standards efforts  
+intro-RelationshipToPrevious	chapter-intro	1.3. Relationship to previous versions of this standard  
+intro-ConformanceTerms	chapter-intro	1.4. Normative Terminology  
+chapter-conform		Chapter 2: Conformance Criteria
+conform-Contents	chapter-conform	Contents
+conform-conformance-overview	chapter-conform	2.1. Overview  
+conform-processing-modes	chapter-conform	2.2. Processing modes  
+conform-features	conform-processing-modes	2.2.1. Features  
+conform-dynamic-interactive-mode	conform-processing-modes	2.2.2. Dynamic interactive mode  
+conform-animated-mode	conform-processing-modes	2.2.3. Animated mode  
+conform-secure-animated-mode	conform-processing-modes	2.2.4. Secure animated mode  
+conform-static-mode	conform-processing-modes	2.2.5. Static mode  
+conform-secure-static-mode	conform-processing-modes	2.2.6. Secure static mode  
+conform-referencing-modes	chapter-conform	2.3. Processing modes for SVG sub-resource documents  
+conform-examples	conform-referencing-modes	2.3.1. Examples  
+conform-DocumentConformanceClasses	chapter-conform	2.4. Document Conformance Classes   
+conform-ConformingSVGDOMSubtrees	conform-DocumentConformanceClasses	2.4.1. Conforming SVG DOM Subtrees  
+conform-ConformingSVGFragments	conform-DocumentConformanceClasses	2.4.2. Conforming SVG Markup Fragments  
+conform-ConformingSVGXMLFragments	conform-DocumentConformanceClasses	2.4.3. Conforming XML-Compatible SVG Markup Fragments  
+conform-ConformingSVGXMLDOMSubtrees	conform-DocumentConformanceClasses	2.4.4. Conforming XML-Compatible SVG DOM Subtrees  
+conform-ConformingSVGStandAloneFiles	conform-DocumentConformanceClasses	2.4.5. Conforming SVG Stand-Alone Files  
+conform-ErrorProcessing	conform-DocumentConformanceClasses	2.4.6. Error processing  
+conform-SoftwareConformanceClasses	chapter-conform	2.5. Software Conformance Classes  
+conform-ConformingSVGGenerators	conform-SoftwareConformanceClasses	2.5.1. Conforming SVG Generators  
+conform-ConformingSVGAuthoringTools	conform-SoftwareConformanceClasses	2.5.2. Conforming SVG Authoring Tools  
+conform-ConformingSVGServers	conform-SoftwareConformanceClasses	2.5.3. Conforming SVG Servers  
+conform-ConformingSVGInterpreters	conform-SoftwareConformanceClasses	2.5.4. Conforming SVG Interpreters  
+conform-ConformingSVGViewers	conform-SoftwareConformanceClasses	2.5.5. Conforming SVG Viewers  
+conform-PrintingImplementationNotes	conform-ConformingSVGViewers	2.5.5.1. Printing implementation notes  
+conform-ConformingHighQualitySVGViewers	conform-SoftwareConformanceClasses	2.5.6. Conforming High-Quality SVG Viewer  
+chapter-render		Chapter 3: Rendering Model
+render-Contents	chapter-render	Contents
+render-Introduction	chapter-render	3.1. Introduction  
+render-RenderingTree	chapter-render	3.2. The rendering tree  
+render-Definitions	render-RenderingTree	3.2.1. Definitions  
+render-Rendered-vs-NonRendered	render-RenderingTree	3.2.2. Rendered versus non-rendered elements  
+render-VisibilityControl	render-RenderingTree	3.2.3. Controlling visibility: the effect of the ‘ display ’ and ‘ visibility ’ properties  
+render-ReusedGraphics	render-RenderingTree	3.2.4. Re-used graphics  
+render-PaintersModel	chapter-render	3.3. The painters model  
+render-RenderingOrder	chapter-render	3.4. Rendering order  
+render-EstablishingStackingContex	render-RenderingOrder	3.4.1. Establishing a stacking context in SVG  
+render-Elements	chapter-render	3.5. How elements are rendered  
+render-Grouping	chapter-render	3.6. How groups are rendered  
+render-ObjectAndGroupOpacityProperties	render-Grouping	3.6.1. Object and group opacity: the effect of the ‘ opacity ’ property  
+render-TypesOfGraphicsElements	chapter-render	3.7. Types of graphics elements  
+render-PaintingShapesAndText	render-TypesOfGraphicsElements	3.7.1. Painting shapes and text  
+render-PaintingRasterImages	render-TypesOfGraphicsElements	3.7.2. Painting raster images  
+render-FilteringPaintRegions	chapter-render	3.8. Filtering painted regions  
+render-ClippingAndMasking	chapter-render	3.9. Clipping and masking  
+render-ParentCompositing	chapter-render	3.10. Parent compositing  
+render-OverflowAndClipProperties	chapter-render	3.11. The effect of the ‘ overflow ’ property  
+chapter-types		Chapter 4: Basic Data Types and Interfaces
+types-Contents	chapter-types	Contents
+types-definitions	chapter-types	4.1. Definitions  
+types-syntax	chapter-types	4.2. Attribute syntax  
+types-Precision	types-syntax	4.2.1. Real number precision  
+types-RangeClamping	types-syntax	4.2.2. Clamping values which are restricted to a particular range  
+types-SVGDOMOverview	chapter-types	4.3. SVG DOM overview  
+types-SVGDOMDependencies	types-SVGDOMOverview	4.3.1. Dependencies for SVG DOM support  
+types-SVGDOMNamingConventions	types-SVGDOMOverview	4.3.2. Naming conventions  
+types-ElementsInTheSVGDOM	types-SVGDOMOverview	4.3.3. Elements in the SVG DOM  
+types-ReflectingAttributes	types-SVGDOMOverview	4.3.4. Reflecting content attributes in the DOM  
+types-SynchronizingReflectedValues	types-SVGDOMOverview	4.3.5. Synchronizing reflected values  
+types-SVGObjectInitialization	types-SVGDOMOverview	4.3.6. Reflecting an empty initial value  
+types-InvalidValues	types-SVGDOMOverview	4.3.7. Invalid values  
+types-DOMInterfacesForSVGElements	chapter-types	4.4. DOM interfaces for SVG elements  
+types-InterfaceSVGElement	types-DOMInterfacesForSVGElements	4.4.1. Interface SVGElement  
+types-InterfaceSVGGraphicsElement	types-DOMInterfacesForSVGElements	4.4.2. Interface SVGGraphicsElement  
+types-InterfaceSVGGeometryElement	types-DOMInterfacesForSVGElements	4.4.3. Interface SVGGeometryElement  
+types-DOMInterfacesForBasicDataTypes	chapter-types	4.5. DOM interfaces for basic data types  
+types-InterfaceSVGNumber	types-DOMInterfacesForBasicDataTypes	4.5.1. Interface SVGNumber  
+types-InterfaceSVGLength	types-DOMInterfacesForBasicDataTypes	4.5.2. Interface SVGLength  
+types-InterfaceSVGAngle	types-DOMInterfacesForBasicDataTypes	4.5.3. Interface SVGAngle  
+types-ListInterfaces	types-DOMInterfacesForBasicDataTypes	4.5.4. List interfaces  
+types-InterfaceSVGNumberList	types-DOMInterfacesForBasicDataTypes	4.5.5. Interface SVGNumberList  
+types-InterfaceSVGLengthList	types-DOMInterfacesForBasicDataTypes	4.5.6. Interface SVGLengthList  
+types-InterfaceSVGStringList	types-DOMInterfacesForBasicDataTypes	4.5.7. Interface SVGStringList  
+types-DOMInterfacesForReflectingSVGAttributes	chapter-types	4.6. DOM interfaces for reflecting animatable SVG attributes  
+types-InterfaceSVGAnimatedBoolean	types-DOMInterfacesForReflectingSVGAttributes	4.6.1. Interface SVGAnimatedBoolean  
+types-InterfaceSVGAnimatedEnumeration	types-DOMInterfacesForReflectingSVGAttributes	4.6.2. Interface SVGAnimatedEnumeration  
+types-InterfaceSVGAnimatedInteger	types-DOMInterfacesForReflectingSVGAttributes	4.6.3. Interface SVGAnimatedInteger  
+types-InterfaceSVGAnimatedNumber	types-DOMInterfacesForReflectingSVGAttributes	4.6.4. Interface SVGAnimatedNumber  
+types-InterfaceSVGAnimatedLength	types-DOMInterfacesForReflectingSVGAttributes	4.6.5. Interface SVGAnimatedLength  
+types-InterfaceSVGAnimatedAngle	types-DOMInterfacesForReflectingSVGAttributes	4.6.6. Interface SVGAnimatedAngle  
+types-InterfaceSVGAnimatedString	types-DOMInterfacesForReflectingSVGAttributes	4.6.7. Interface SVGAnimatedString  
+types-InterfaceSVGAnimatedRect	types-DOMInterfacesForReflectingSVGAttributes	4.6.8. Interface SVGAnimatedRect  
+types-InterfaceSVGAnimatedNumberList	types-DOMInterfacesForReflectingSVGAttributes	4.6.9. Interface SVGAnimatedNumberList  
+types-InterfaceSVGAnimatedLengthList	types-DOMInterfacesForReflectingSVGAttributes	4.6.10. Interface SVGAnimatedLengthList  
+types-OtherDOMInterfaces	chapter-types	4.7. Other DOM interfaces  
+types-InterfaceSVGUnitTypes	types-OtherDOMInterfaces	4.7.1. Interface SVGUnitTypes  
+types-InterfaceSVGTests	types-OtherDOMInterfaces	4.7.2. Mixin SVGTests  
+types-InterfaceSVGFitToViewBox	types-OtherDOMInterfaces	4.7.3. Mixin SVGFitToViewBox  
+types-InterfaceSVGURIReference	types-OtherDOMInterfaces	4.7.4. Mixin SVGURIReference  
+chapter-struct		Chapter 5: Document Structure
+struct-Contents	chapter-struct	Contents
+struct-NewDocument	chapter-struct	5.1. Defining an SVG document fragment: the  ‘svg’  element  
+struct-NewDocumentOverview	struct-NewDocument	5.1.1. Overview  
+struct-Namespace	struct-NewDocument	5.1.2. Namespace  
+struct-Definitions	struct-NewDocument	5.1.3. Definitions  
+struct-SVGElement	struct-NewDocument	5.1.4. The  ‘svg’  element  
+struct-Groups	chapter-struct	5.2. Grouping: the  ‘g’  element  
+struct-GroupsOverview	struct-Groups	5.2.1. Overview  
+struct-GElement	struct-Groups	5.2.2. The  ‘g’  element  
+struct-Head	chapter-struct	5.3. Defining content for reuse, and the  ‘defs’  element  
+struct-Overview	struct-Head	5.3.1. Overview  
+struct-DefsElement	struct-Head	5.3.2. The  ‘defs’  element  
+struct-SymbolElement	chapter-struct	5.4. The  ‘symbol’  element  
+struct-SymbolAttributes	struct-SymbolElement	5.4.1. Attributes  
+struct-SymbolNotes	struct-SymbolElement	5.4.2. Notes on symbols  
+struct-UseElement	chapter-struct	5.5. The  ‘use’  element  
+struct-UseShadowTree	struct-UseElement	5.5.1. The use-element shadow tree  
+struct-UseLayout	struct-UseElement	5.5.2. Layout of re-used graphics  
+struct-UseStyleInheritance	struct-UseElement	5.5.3. Style Scoping and Inheritance  
+struct-UseAnimations	struct-UseElement	5.5.4. Animations in use-element shadow trees  
+struct-UseEventHandling	struct-UseElement	5.5.5. Event handling in use-element shadow trees  
+struct-ConditionalProcessing	chapter-struct	5.6. Conditional processing  
+struct-ConditionalProcessingOverview	struct-ConditionalProcessing	5.6.1. Conditional processing overview  
+struct-ConditionalProcessingDefinitions	struct-ConditionalProcessing	5.6.2. Definitions  
+struct-SwitchElement	struct-ConditionalProcessing	5.6.3. The  ‘switch’  element  
+struct-ConditionalProcessingRequiredExtensionsAttribute	struct-ConditionalProcessing	5.6.4. The  ‘requiredExtensions’  attribute  
+struct-ConditionalProcessingSystemLanguageAttribute	struct-ConditionalProcessing	5.6.5. The  ‘systemLanguage’  attribute  
+struct-DescriptionAndTitleElements	chapter-struct	5.7. The  ‘desc’  and  ‘title’  elements  
+struct-DescriptionDefinitions	struct-DescriptionAndTitleElements	5.7.1. Definition  
+struct-MetadataElement	chapter-struct	5.8. The  ‘metadata’  element  
+struct-HTMLMetadataElements	chapter-struct	5.9. HTML metadata elements  
+struct-ForeignNamespaces	chapter-struct	5.10. Foreign namespaces and private data  
+struct-CommonAttributes	chapter-struct	5.11. Common attributes  
+struct-CommonAttributeDefinitions	struct-CommonAttributes	5.11.1. Definitions  
+struct-Core.attrib	struct-CommonAttributes	5.11.2. Attributes common to all elements:  ‘id’   
+struct-LangSpaceAttrs	struct-CommonAttributes	5.11.3. The  ‘lang’  and  ‘xml:lang’  attributes  
+struct-WhitespaceProcessingXMLSpaceAttribute	struct-CommonAttributes	5.11.4. The  ‘xml:space’  attribute  
+struct-tabindexattribute	struct-CommonAttributes	5.11.5. The  ‘tabindex’  attribute  
+struct-autofocusattribute	struct-CommonAttributes	5.11.6. The  ‘autofocus’  attribute  
+struct-DataAttributes	struct-CommonAttributes	5.11.7. The  ‘data-*’  attributes  
+struct-WAIARIAAttributes	chapter-struct	5.12. WAI-ARIA attributes  
+struct-WAIARIA-definitions	struct-WAIARIAAttributes	5.12.1. Definitions  
+struct-roleattribute	struct-WAIARIAAttributes	5.12.2. Role attribute  
+struct-ARIAStateandPropertyAttributes	struct-WAIARIAAttributes	5.12.3. State and property attributes (all aria- attributes)  
+struct-implicit-aria-semantics	struct-WAIARIAAttributes	5.12.4. Implicit and Allowed ARIA Semantics  
+struct-DOMInterfaces	chapter-struct	5.13. DOM interfaces  
+struct-InterfaceDocumentExtensions	struct-DOMInterfaces	5.13.1. Extensions to the Document interface  
+struct-InterfaceSVGSVGElement	struct-DOMInterfaces	5.13.2. Interface SVGSVGElement  
+struct-InterfaceSVGGElement	struct-DOMInterfaces	5.13.3. Interface SVGGElement  
+struct-InterfaceSVGDefsElement	struct-DOMInterfaces	5.13.4. Interface SVGDefsElement  
+struct-InterfaceSVGDescElement	struct-DOMInterfaces	5.13.5. Interface SVGDescElement  
+struct-InterfaceSVGMetadataElement	struct-DOMInterfaces	5.13.6. Interface SVGMetadataElement  
+struct-InterfaceSVGTitleElement	struct-DOMInterfaces	5.13.7. Interface SVGTitleElement  
+struct-InterfaceSVGSymbolElement	struct-DOMInterfaces	5.13.8. Interface SVGSymbolElement  
+struct-InterfaceSVGUseElement	struct-DOMInterfaces	5.13.9. Interface SVGUseElement  
+struct-InterfaceSVGUseElementShadowRoot	struct-DOMInterfaces	5.13.10. Interface SVGUseElementShadowRoot  
+struct-InterfaceShadowAnimation	struct-DOMInterfaces	5.13.11. Interface ShadowAnimation  
+struct-InterfaceSVGSwitchElement	struct-DOMInterfaces	5.13.12. Interface SVGSwitchElement  
+struct-InterfaceGetSVGDocument	struct-DOMInterfaces	5.13.13. Mixin GetSVGDocument  
+chapter-styling		Chapter 6: Styling
+styling-Contents	chapter-styling	Contents
+styling-StylingUsingCSS	chapter-styling	6.1. Styling SVG content using CSS  
+styling-StyleElement	chapter-styling	6.2. Inline style sheets: the  ‘style’  element  
+styling-LinkElement	chapter-styling	6.3. External style sheets: the effect of the HTML  ‘link’  element  
+styling-StyleSheetsInHTMLDocuments	chapter-styling	6.4. Style sheets in HTML documents  
+styling-ElementSpecificStyling	chapter-styling	6.5. Element-specific styling: the  ‘class’  and  ‘style’  attributes  
+styling-PresentationAttributes	chapter-styling	6.6. Presentation attributes  
+styling-RequiredProperties	chapter-styling	6.7. Required properties  
+styling-UAStyleSheet	chapter-styling	6.8. User agent style sheet  
+styling-RequiredCSSFeatures	chapter-styling	6.9. Required CSS features  
+styling-DOMInterfaces	chapter-styling	6.10. DOM interfaces  
+styling-InterfaceSVGStyleElement	styling-DOMInterfaces	6.10.1. Interface SVGStyleElement  
+chapter-geometry		Chapter 7: Geometry Properties
+geometry-Contents	chapter-geometry	Contents
+geometry-CX	chapter-geometry	7.1. Horizontal center coordinate: The ‘ cx ’ property  
+geometry-CY	chapter-geometry	7.2. Vertical center coordinate: The ‘ cy ’ property  
+geometry-R	chapter-geometry	7.3. Radius: The ‘ r ’ property  
+geometry-RX	chapter-geometry	7.4. Horizontal radius: The ‘ rx ’ property  
+geometry-RY	chapter-geometry	7.5. Vertical radius: The ‘ ry ’ property  
+geometry-X	chapter-geometry	7.6. Horizontal coordinate: The ‘ x ’ property  
+geometry-Y	chapter-geometry	7.7. Vertical coordinate: The ‘ y ’ property  
+geometry-Sizing	chapter-geometry	7.8. Sizing properties: the effect of the ‘ width ’ and ‘ height ’ properties  
+chapter-coords		Chapter 8: Coordinate Systems, Transformations and Units
+coords-Contents	chapter-coords	Contents
+coords-Introduction	chapter-coords	8.1. Introduction  
+coords-ComputingAViewportsTransform	chapter-coords	8.2. Computing the equivalent transform of an SVG viewport  
+coords-ViewportSpace	chapter-coords	8.3. The initial viewport  
+coords-InitialCoordinateSystem	chapter-coords	8.4. The initial coordinate system  
+coords-TransformProperty	chapter-coords	8.5. The ‘ transform ’ property  
+coords-ViewBoxAttribute	chapter-coords	8.6. The  ‘viewBox’  attribute  
+coords-PreserveAspectRatioAttribute	chapter-coords	8.7. The  ‘preserveAspectRatio’  attribute  
+coords-EstablishingANewSVGViewport	chapter-coords	8.8. Establishing a new SVG viewport  
+coords-Units	chapter-coords	8.9. Units  
+coords-BoundingBoxes	chapter-coords	8.10. Bounding boxes  
+coords-ObjectBoundingBoxUnits	chapter-coords	8.11. Object bounding box units  
+coords-SizingSVGInCSS	chapter-coords	8.12. Intrinsic sizing properties of SVG content  
+coords-VectorEffects	chapter-coords	8.13. Vector effects  
+coords-VectorEffectsCalculation	coords-VectorEffects	8.13.1. Computing the vector effects  
+coords-NestedVectorEffectsCalculation	coords-VectorEffects	8.13.2. Computing the vector effects for nested viewport coordinate systems  
+coords-VectorEffectsExamples	coords-VectorEffects	8.13.3. Examples of vector effects  
+coords-DOMInterfaces	chapter-coords	8.14. DOM interfaces  
+coords-InterfaceSVGTransform	coords-DOMInterfaces	8.14.1. Interface SVGTransform  
+coords-InterfaceSVGTransformList	coords-DOMInterfaces	8.14.2. Interface SVGTransformList  
+coords-InterfaceSVGAnimatedTransformList	coords-DOMInterfaces	8.14.3. Interface SVGAnimatedTransformList  
+coords-InterfaceSVGPreserveAspectRatio	coords-DOMInterfaces	8.14.4. Interface SVGPreserveAspectRatio  
+coords-InterfaceSVGAnimatedPreserveAspectRatio	coords-DOMInterfaces	8.14.5. Interface SVGAnimatedPreserveAspectRatio  
+chapter-paths		Chapter 9: Paths
+paths-Contents	chapter-paths	Contents
+paths-Introduction	chapter-paths	9.1. Introduction  
+paths-PathElement	chapter-paths	9.2. The  ‘path’  element  
+paths-PathData	chapter-paths	9.3. Path data  
+paths-PathDataGeneralInformation	paths-PathData	9.3.1. General information about path data  
+paths-TheDProperty	paths-PathData	9.3.2. Specifying path data: the ‘ d ’ property  
+paths-PathDataMovetoCommands	paths-PathData	9.3.3. The  "moveto"  commands  
+paths-PathDataClosePathCommand	paths-PathData	9.3.4. The  "closepath"  command  
+paths-PathDataLinetoCommands	paths-PathData	9.3.5. The  "lineto"  commands  
+paths-PathDataCubicBezierCommands	paths-PathData	9.3.6. The cubic Bézier curve commands  
+paths-PathDataQuadraticBezierCommands	paths-PathData	9.3.7. The quadratic Bézier curve commands  
+paths-PathDataEllipticalArcCommands	paths-PathData	9.3.8. The elliptical arc curve commands  
+paths-PathDataBNF	paths-PathData	9.3.9. The grammar for path data  
+paths-PathDirectionality	chapter-paths	9.4. Path directionality  
+paths-PathElementImplementationNotes	chapter-paths	9.5. Implementation notes  
+paths-ArcOutOfRangeParameters	paths-PathElementImplementationNotes	9.5.1. Out-of-range elliptical arc parameters  
+paths-ReflectedControlPoints	paths-PathElementImplementationNotes	9.5.2. Reflected control points  
+paths-ZeroLengthSegments	paths-PathElementImplementationNotes	9.5.3. Zero-length path segments  
+paths-PathDataErrorHandling	paths-PathElementImplementationNotes	9.5.4. Error handling in path data  
+paths-DistanceAlongAPath	chapter-paths	9.6. Distance along a path  
+paths-PathLengthAttribute	paths-DistanceAlongAPath	9.6.1. The  ‘pathLength’  attribute  
+paths-PathLengthProperty	paths-DistanceAlongAPath	9.6.2. The ‘ path-length ’ property  
+paths-DOMInterfaces	chapter-paths	9.7. DOM interfaces  
+paths-InterfaceSVGPathElement	paths-DOMInterfaces	9.7.1. Interface SVGPathElement  
+chapter-shapes		Chapter 10: Basic Shapes
+shapes-Contents	chapter-shapes	Contents
+shapes-Introduction	chapter-shapes	10.1. Introduction and definitions  
+shapes-RectElement	chapter-shapes	10.2. The  ‘rect’  element  
+shapes-CircleElement	chapter-shapes	10.3. The  ‘circle’  element  
+shapes-EllipseElement	chapter-shapes	10.4. The  ‘ellipse’  element  
+shapes-LineElement	chapter-shapes	10.5. The  ‘line’  element  
+shapes-PolylineElement	chapter-shapes	10.6. The  ‘polyline’  element  
+shapes-PolygonElement	chapter-shapes	10.7. The  ‘polygon’  element  
+shapes-DOMInterfaces	chapter-shapes	10.8. DOM interfaces  
+shapes-InterfaceSVGRectElement	shapes-DOMInterfaces	10.8.1. Interface SVGRectElement  
+shapes-InterfaceSVGCircleElement	shapes-DOMInterfaces	10.8.2. Interface SVGCircleElement  
+shapes-InterfaceSVGEllipseElement	shapes-DOMInterfaces	10.8.3. Interface SVGEllipseElement  
+shapes-InterfaceSVGLineElement	shapes-DOMInterfaces	10.8.4. Interface SVGLineElement  
+shapes-InterfaceSVGAnimatedPoints	shapes-DOMInterfaces	10.8.5. Mixin SVGAnimatedPoints  
+shapes-InterfaceSVGPointList	shapes-DOMInterfaces	10.8.6. Interface SVGPointList  
+shapes-InterfaceSVGPolylineElement	shapes-DOMInterfaces	10.8.7. Interface SVGPolylineElement  
+shapes-InterfaceSVGPolygonElement	shapes-DOMInterfaces	10.8.8. Interface SVGPolygonElement  
+chapter-text		Chapter 11: Text
+text-Contents	chapter-text	Contents
+text-Introduction	chapter-text	11.1. Introduction  
+text-Definitions	text-Introduction	11.1.1. Definitions  
+text-FontsGlyphs	text-Introduction	11.1.2. Fonts and glyphs  
+text-GlyphsMetrics	text-Introduction	11.1.3. Glyph metrics and layout  
+text-TextElement	chapter-text	11.2. The  ‘text’  and    ‘tspan’  elements  
+text-TSpanAttributes	text-TextElement	11.2.1. Attributes  
+text-TSpanNotes	text-TextElement	11.2.2. Notes on 'x', 'y', 'dx', 'dy' and 'rotate'  
+text-TextLayout	chapter-text	11.3. Text layout – Introduction  
+text-TextLayoutContentArea	chapter-text	11.4. Text layout – Content Area  
+text-InlineSize	text-TextLayoutContentArea	11.4.1. The ‘ inline-size ’ property  
+text-TextLayoutAlgorithm	chapter-text	11.5. Text layout – Algorithm  
+text-TextLayoutPre	chapter-text	11.6. Pre-formatted text  
+text-TextLayoutPreMultiline	text-TextLayoutPre	11.6.1. Multi-line text via 'white-space'  
+text-TextLayoutPreAdjustments	text-TextLayoutPre	11.6.2. Repositioning Glyphs  
+text-TextLayoutAuto	chapter-text	11.7. Auto-wrapped text  
+text-TextLayoutAutoNotes	text-TextLayoutAuto	11.7.1. Notes on Text Wrapping  
+text-TextLayoutAutoNotesStart	text-TextLayoutAutoNotes	11.7.1.1. First Line Positioning  
+text-TextLayoutAutoNotesBrokenLines	text-TextLayoutAutoNotes	11.7.1.2. Broken Lines  
+text-TextLayoutPath	chapter-text	11.8. Text on a path  
+text-TextPathElement	text-TextLayoutPath	11.8.1. The  ‘textPath’  element  
+text-TextPathAttributes	text-TextLayoutPath	11.8.2. Attributes  
+text-TextpathLayoutRules	text-TextLayoutPath	11.8.3. Text on a path layout rules  
+text-TextRenderingOrder	chapter-text	11.9. Text rendering order  
+text-TextProperties	chapter-text	11.10. Properties and pseudo-elements  
+text-TextPropertiesSVG	text-TextProperties	11.10.1. SVG properties  
+text-TextAnchoringProperties	text-TextPropertiesSVG	11.10.1.1. Text alignment, the ‘ text-anchor ’ property  
+text-GlyphOrientationHorizontalProperty	text-TextPropertiesSVG	11.10.1.2. The ‘ glyph-orientation-horizontal ’ property  
+text-GlyphOrientationVerticalProperty	text-TextPropertiesSVG	11.10.1.3. The ‘ glyph-orientation-vertical ’ property  
+text-KerningProperty	text-TextPropertiesSVG	11.10.1.4. The ‘ kerning ’ property  
+text-TextPropertiesAdaptions	text-TextProperties	11.10.2. SVG adaptions  
+text-FontVariantProperty	text-TextPropertiesAdaptions	11.10.2.1. The ‘ font-variant ’ property  
+text-LineHeightProperty	text-TextPropertiesAdaptions	11.10.2.2. The ‘ line-height ’ property  
+text-WritingModeProperty	text-TextPropertiesAdaptions	11.10.2.3. The ‘ writing-mode ’ property  
+text-DirectionProperty	text-TextPropertiesAdaptions	11.10.2.4. The ‘ direction ’ property  
+text-DominantBaselineProperty	text-TextPropertiesAdaptions	11.10.2.5. The ‘ dominant-baseline ’ property  
+text-AlignmentBaselineProperty	text-TextPropertiesAdaptions	11.10.2.6. The ‘ alignment-baseline ’ property  
+text-BaselineShiftProperty	text-TextPropertiesAdaptions	11.10.2.7. The ‘ baseline-shift ’ property  
+text-LetterSpacingProperty	text-TextPropertiesAdaptions	11.10.2.8. The ‘ letter-spacing ’ property  
+text-WordSpacingProperty	text-TextPropertiesAdaptions	11.10.2.9. The ‘ word-spacing ’ property  
+text-TextOverflowProperty	text-TextPropertiesAdaptions	11.10.2.10. The ‘ text-overflow ’ property  
+text-WhiteSpace	text-TextProperties	11.10.3. White space  
+text-TextWhiteSpace	text-WhiteSpace	11.10.3.1. SVG 2 Preferred white space handling, the ‘ white-space ’ property  
+text-LegacyXMLSpace	text-WhiteSpace	11.10.3.2. Legacy white-space handling, the ‘ xml:space ’ property  
+text-DuplicateWhiteSpace	text-WhiteSpace	11.10.3.3. Duplicate white-space directives  
+text-TextDecorationProperties	chapter-text	11.11. Text decoration  
+text-TextSelection	chapter-text	11.12. Text selection and clipboard operations  
+text-TextSelectionImplementationNotes	text-TextSelection	11.12.1. Text selection implementation notes  
+text-DOMInterfaces	chapter-text	11.13. DOM interfaces  
+text-InterfaceSVGTextContentElement	text-DOMInterfaces	11.13.1. Interface SVGTextContentElement  
+text-InterfaceSVGTextPositioningElement	text-DOMInterfaces	11.13.2. Interface SVGTextPositioningElement  
+text-InterfaceSVGTextElement	text-DOMInterfaces	11.13.3. Interface SVGTextElement  
+text-InterfaceSVGTSpanElement	text-DOMInterfaces	11.13.4. Interface SVGTSpanElement  
+text-InterfaceSVGTextPathElement	text-DOMInterfaces	11.13.5. Interface SVGTextPathElement  
+chapter-embedded		Chapter 12: Embedded Content
+embedded-Contents	chapter-embedded	Contents
+embedded-Overview	chapter-embedded	12.1. Overview  
+embedded-Placement	chapter-embedded	12.2. Placement of the embedded content  
+embedded-ImageElement	chapter-embedded	12.3. The  ‘image’  element  
+embedded-ForeignObjectElement	chapter-embedded	12.4. The  ‘foreignObject’  element  
+embedded-DOMInterfaces	chapter-embedded	12.5. DOM interfaces  
+embedded-InterfaceSVGImageElement	embedded-DOMInterfaces	12.5.1. Interface SVGImageElement  
+embedded-InterfaceSVGForeignObjectElement	embedded-DOMInterfaces	12.5.2. Interface SVGForeignObjectElement  
+chapter-painting		Chapter 13: Painting: Filling, Stroking and Marker Symbols
+painting-Contents	chapter-painting	Contents
+painting-Introduction	chapter-painting	13.1. Introduction  
+painting-Definitions	painting-Introduction	13.1.1. Definitions  
+painting-SpecifyingPaint	chapter-painting	13.2. Specifying paint  
+painting-ColorProperty	chapter-painting	13.3. The effect of the ‘ color ’ property  
+painting-FillProperties	chapter-painting	13.4. Fill properties  
+painting-SpecifyingFillPaint	painting-FillProperties	13.4.1. Specifying fill paint: the ‘ fill ’ property  
+painting-WindingRule	painting-FillProperties	13.4.2. Winding rule: the ‘ fill-rule ’ property  
+painting-FillOpacity	painting-FillProperties	13.4.3. Fill paint opacity: the ‘ fill-opacity ’ property  
+painting-StrokeProperties	chapter-painting	13.5. Stroke properties  
+painting-SpecifyingStrokePaint	painting-StrokeProperties	13.5.1. Specifying stroke paint: the ‘ stroke ’ property  
+painting-StrokeOpacity	painting-StrokeProperties	13.5.2. Stroke paint opacity: the ‘ stroke-opacity ’ property  
+painting-StrokeWidth	painting-StrokeProperties	13.5.3. Stroke width: the ‘ stroke-width ’ property  
+painting-LineCaps	painting-StrokeProperties	13.5.4. Drawing caps at the ends of strokes: the ‘ stroke-linecap ’ property  
+painting-LineJoin	painting-StrokeProperties	13.5.5. Controlling line joins: the ‘ stroke-linejoin ’ and ‘ stroke-miterlimit ’ properties  
+painting-StrokeDashing	painting-StrokeProperties	13.5.6. Dashing strokes: the ‘ stroke-dasharray ’ and ‘ stroke-dashoffset ’ properties  
+painting-StrokeShape	painting-StrokeProperties	13.5.7. Computing the shape of the stroke  
+painting-PaintingVectorEffects	chapter-painting	13.6. Vector effects  
+painting-Markers	chapter-painting	13.7. Markers  
+painting-MarkerElement	painting-Markers	13.7.1. The  ‘marker’  element  
+painting-VertexMarkerProperties	painting-Markers	13.7.2. Vertex markers: the ‘ marker-start ’, ‘ marker-mid ’ and ‘ marker-end ’ properties  
+painting-MarkerShorthand	painting-Markers	13.7.3. Marker shorthand: the ‘ marker ’ property  
+painting-RenderingMarkers	painting-Markers	13.7.4. Rendering markers  
+painting-PaintOrder	chapter-painting	13.8. Controlling paint operation order: the ‘ paint-order ’ property  
+painting-ColorInterpolation	chapter-painting	13.9. Color space for interpolation: the ‘ color-interpolation ’ property  
+painting-RenderingHints	chapter-painting	13.10. Rendering hints  
+painting-ShapeRendering	painting-RenderingHints	13.10.1. The ‘ shape-rendering ’ property  
+painting-TextRendering	painting-RenderingHints	13.10.2. The ‘ text-rendering ’ property  
+painting-ImageRendering	painting-RenderingHints	13.10.3. The ‘ image-rendering ’ property  
+painting-WillChange	chapter-painting	13.11. The effect of the ‘ will-change ’ property  
+painting-DOMInterfaces	chapter-painting	13.12. DOM interfaces  
+painting-InterfaceSVGMarkerElement	painting-DOMInterfaces	13.12.1. Interface SVGMarkerElement  
+chapter-pservers		Chapter 14: Paint Servers: Gradients and Patterns
+pservers-Contents	chapter-pservers	Contents
+pservers-Introduction	chapter-pservers	14.1. Introduction  
+pservers-PaintServerTemplates	pservers-Introduction	14.1.1. Using paint servers as templates  
+pservers-Gradients	chapter-pservers	14.2. Gradients  
+pservers-Definitions	pservers-Gradients	14.2.1. Definitions  
+pservers-LinearGradients	pservers-Gradients	14.2.2. Linear gradients  
+pservers-LinearGradientAttributes	pservers-LinearGradients	14.2.2.1. Attributes  
+pservers-LinearGradientNotes	pservers-LinearGradients	14.2.2.2. Notes on linear gradients  
+pservers-RadialGradients	pservers-Gradients	14.2.3. Radial gradients  
+pservers-RadialGradientAttributes	pservers-RadialGradients	14.2.3.1. Attributes  
+pservers-RadialGradientNotes	pservers-RadialGradients	14.2.3.2. Notes on radial gradients  
+pservers-GradientStops	pservers-Gradients	14.2.4. Gradient stops  
+pservers-GradientStopAttributes	pservers-GradientStops	14.2.4.1. Attributes  
+pservers-StopColorProperties	pservers-GradientStops	14.2.4.2. Properties  
+pservers-StopNotes	pservers-GradientStops	14.2.4.3. Notes on gradient stops  
+pservers-Patterns	chapter-pservers	14.3. Patterns  
+pservers-PatternElementAttributes	pservers-Patterns	14.3.1. Attributes  
+pservers-PatternNotes	pservers-Patterns	14.3.2. Notes on patterns  
+pservers-DOMInterfaces	chapter-pservers	14.4. DOM interfaces  
+pservers-InterfaceSVGGradientElement	pservers-DOMInterfaces	14.4.1. Interface SVGGradientElement  
+pservers-InterfaceSVGLinearGradientElement	pservers-DOMInterfaces	14.4.2. Interface SVGLinearGradientElement  
+pservers-InterfaceSVGRadialGradientElement	pservers-DOMInterfaces	14.4.3. Interface SVGRadialGradientElement  
+pservers-InterfaceSVGStopElement	pservers-DOMInterfaces	14.4.4. Interface SVGStopElement  
+pservers-InterfaceSVGPatternElement	pservers-DOMInterfaces	14.4.5. Interface SVGPatternElement  
+chapter-interact		Chapter 15: Scripting and Interactivity
+interact-Contents	chapter-interact	Contents
+interact-Introduction	chapter-interact	15.1. Introduction  
+interact-SVGEvents	chapter-interact	15.2. Supported events  
+interact-RelationshipWithUIEVENTS	interact-SVGEvents	15.2.1. Relationship with UI Events  
+interact-UIEvents	chapter-interact	15.3. User interface events  
+interact-PointerEvents	chapter-interact	15.4. Pointer events  
+interact-pointer-processing	chapter-interact	15.5. Hit-testing and processing order for user interface events  
+interact-hit-testing	interact-pointer-processing	15.5.1. Hit-testing  
+interact-event-processing	interact-pointer-processing	15.5.2. Event processing  
+interact-PointerEventsProp	chapter-interact	15.6. The ‘ pointer-events ’ property  
+interact-Focus	chapter-interact	15.7. Focus  
+interact-EventAttributes	chapter-interact	15.8. Event attributes  
+interact-AnimationEvents	interact-EventAttributes	15.8.1. Animation event attributes  
+interact-ScriptElement	chapter-interact	15.9. The  ‘script’  element  
+interact-DOMInterfaces	chapter-interact	15.10. DOM interfaces  
+interact-InterfaceSVGScriptElement	interact-DOMInterfaces	15.10.1. Interface SVGScriptElement  
+chapter-linking		Chapter 16: Linking
+linking-Contents	chapter-linking	Contents
+linking-URLReference	chapter-linking	16.1. References  
+linking-HeadOverview	linking-URLReference	16.1.1. Overview  
+AlteringHref	linking-HeadOverview	Altering the  'href'  attribute
+linking-definitions	linking-URLReference	16.1.2. Definitions  
+linking-URLandURI	linking-URLReference	16.1.3. URLs and URIs  
+linking-URLforms	linking-URLReference	16.1.4. Syntactic forms: URL and <url>  
+linking-linkRefAttrs	linking-URLReference	16.1.5. URL reference attributes  
+linking-XLinkRefAttrs	linking-URLReference	16.1.6. Deprecated XLink URL reference attributes  
+linking-processingURL	linking-URLReference	16.1.7. Processing of URL references  
+linking-processingURL-absolute	linking-processingURL	16.1.7.1. Generating the absolute URL  
+linking-processingURL-fetch	linking-processingURL	16.1.7.2. Fetching the document  
+linking-processingURL-parsing	linking-processingURL	16.1.7.3. Processing the subresource document  
+linking-processingURL-target	linking-processingURL	16.1.7.4. Identifying the target element  
+linking-processingURL-validity	linking-processingURL	16.1.7.5. Valid URL targets  
+linking-Links	chapter-linking	16.2. Links out of SVG content: the  ‘a’  element  
+linking-LinksIntoSVG	chapter-linking	16.3. Linking into SVG content: URL fragments and SVG views  
+linking-SVGFragmentIdentifiers	linking-LinksIntoSVG	16.3.1. SVG fragment identifiers  
+linking-SVGFragmentIdentifiersDefinitions	linking-LinksIntoSVG	16.3.2. SVG fragment identifiers definitions  
+linking-ViewElement	linking-LinksIntoSVG	16.3.3. Predefined views: the  ‘view’  element  
+linking-DOMInterfaces	chapter-linking	16.4. DOM interfaces  
+linking-InterfaceSVGAElement	linking-DOMInterfaces	16.4.1. Interface SVGAElement  
+linking-InterfaceSVGViewElement	linking-DOMInterfaces	16.4.2. Interface SVGViewElement  
+chapter-idl		Appendix A: IDL Definitions
+chapter-implnote		Appendix B: Implementation Notes
+implnote-Contents	chapter-implnote	Contents
+implnote-Introduction	chapter-implnote	B.1. Introduction  
+implnote-ArcImplementationNotes	chapter-implnote	B.2. Elliptical arc parameter conversion  
+implnote-ArcSyntax	implnote-ArcImplementationNotes	B.2.1. Elliptical arc endpoint syntax  
+implnote-ArcParameterizationAlternatives	implnote-ArcImplementationNotes	B.2.2. Parameterization alternatives  
+implnote-ArcConversionCenterToEndpoint	implnote-ArcImplementationNotes	B.2.3. Conversion from center to endpoint parameterization  
+implnote-ArcConversionEndpointToCenter	implnote-ArcImplementationNotes	B.2.4. Conversion from endpoint to center parameterization  
+implnote-ArcCorrectionOutOfRangeRadii	implnote-ArcImplementationNotes	B.2.5. Correction of out-of-range radii  
+implnote-NumericPrecisionImplementationNotes	chapter-implnote	B.3. Notes on generating high-precision geometry  
+chapter-access		Appendix C: Accessibility Support
+access-Contents	chapter-access	Contents
+access-AccessibilityAndSVG	chapter-access	C.1. SVG Accessibility Features  
+access-SVGRelatedAccessibilityDocuments	chapter-access	C.2. Supporting SVG Accessibility Specifications and Guidelines  
+chapter-animate		Appendix D: Animating SVG Documents
+chapter-refs		Appendix E: References
+refs-Contents	chapter-refs	Contents
+refs-NormativeReferences	chapter-refs	E.1. Normative references  
+refs-InformativeReferences	chapter-refs	E.2. Informative references  
+chapter-eltindex		Appendix F: Element Index
+chapter-attindex		Appendix G: Attribute Index
+attindex-Contents	chapter-attindex	Contents
+attindex-RegularAttributes	chapter-attindex	G.1. Regular attributes  
+attindex-PresentationAttributes	chapter-attindex	G.2. Presentation attributes  
+chapter-propidx		Appendix H: Property Index
+chapter-idlindex		Appendix I: IDL Index
+mimereg-mimereg		Appendix J: Media Type Registration for image/svg+xml
+mimereg-Contents	mimereg-mimereg	Contents
+mimereg-mime-intro	mimereg-mimereg	J.1.  Introduction   
+mimereg-mime-registration	mimereg-mimereg	J.2.  Registration of media type image/svg+xml   
+chapter-changes		Appendix K: Changes from SVG 1.1
+changes-Contents	chapter-changes	Contents
+changes-editorial	chapter-changes	K.1. Editorial changes  
+changes-substantial	chapter-changes	K.2. Substantial changes  
+changes-whole	changes-substantial	K.2.1. Across the whole document  
+changes-concepts	changes-substantial	K.2.2. Concepts chapter (SVG 1.1 only)  
+changes-conform	changes-substantial	K.2.3. Conformance Criteria chapter (Appendix in SVG 1.1)  
+changes-rendering	changes-substantial	K.2.4. Rendering Model chapter  
+changes-types	changes-substantial	K.2.5. Basic Data Types and Interfaces chapter  
+changes-structure	changes-substantial	K.2.6. Document Structure chapter  
+changes-styling	changes-substantial	K.2.7. Styling chapter  
+changes-geometry	changes-substantial	K.2.8. Geometry Properties chapter (SVG 2 only)  
+changes-coords	changes-substantial	K.2.9. Coordinate Systems, Transformations and Units chapter  
+changes-paths	changes-substantial	K.2.10. Paths chapter  
+changes-shapes	changes-substantial	K.2.11. Basic Shapes chapter  
+changes-text	changes-substantial	K.2.12. Text chapter  
+changes-embedded	changes-substantial	K.2.13. Embedded Content chapter (SVG 2 only)  
+changes-painting	changes-substantial	K.2.14. Painting chapter  
+changes-color	changes-substantial	K.2.15. Color chapter (SVG 1.1 only)  
+changes-pservers	changes-substantial	K.2.16. Paint Servers chapter (called Gradients and Patterns in SVG 1.1)  
+changes-masking	changes-substantial	K.2.17. Clipping, Masking and Compositing chapter (SVG 1.1 only)  
+changes-filters	changes-substantial	K.2.18. Filter Effects chapter (SVG 1.1 only)  
+changes-interact	changes-substantial	K.2.19. Scripting and Interactivity chapter (separate chapters in SVG 1.1)  
+changes-linking	changes-substantial	K.2.20. Linking chapter  
+changes-script	changes-substantial	K.2.21. Scripting chapter (in SVG 1.1)  
+changes-animate	changes-substantial	K.2.22. Animation chapter (SVG 1.1 only)  
+changes-fonts	changes-substantial	K.2.23. Fonts chapter (SVG 1.1 only)  
+changes-metadata	changes-substantial	K.2.24. Metadata chapter (SVG 1.1 only)  
+changes-backward	changes-substantial	K.2.25. Backwards Compatibility chapter (SVG 1.1 only)  
+changes-extend	changes-substantial	K.2.26. Extensibility chapter (SVG 1.1 only)  
+changes-svgdtd	changes-substantial	K.2.27. Document Type Definition appendix (SVG 1.1 only)  
+changes-svgdom	changes-substantial	K.2.28. SVG Document Object Model (DOM)(SVG 1.1 Only)  
+changes-idl	changes-substantial	K.2.29. IDL Definitions appendix  
+changes-java	changes-substantial	K.2.30. Java Language Binding appendix (SVG 1.1 only)  
+changes-escript	changes-substantial	K.2.31. ECMAScript Language Binding appendix (SVG 1.1 only)  
+changes-impreqs	changes-substantial	K.2.32. Implementation Notes appendix (was Implementation Requirements in SVG 1.1)  
+changes-access	changes-substantial	K.2.33. Accessibility Support appendix  
+changes-i18n	changes-substantial	K.2.34. Internationalization Support appendix (SVG 1.1 only)  
+changes-minimize	changes-substantial	K.2.35. Minimizing SVG File Sizes appendix (SVG 1.1 only)  
+changes-animate-appendix	changes-substantial	K.2.36. Animating SVG Documents appendix (SVG 2 only)  
+changes-refs	changes-substantial	K.2.37. References appendix  
+changes-other-appendix	changes-substantial	K.2.38. Element, Attribute, and Property index appendices  
+changes-idlindex	changes-substantial	K.2.39. IDL Index appendix (SVG 2 only)  
+changes-feature	changes-substantial	K.2.40. Feature Strings (SVG 1.1 only)  
+PRODUCTIONS
+PROVISIONS
+intro-ConformanceTerms	MUST	Within this specification, the key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" are to be interpreted as described in Key words for use in RFCs to Indicate Requirement Levels [ rfc2119 ].

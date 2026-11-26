@@ -1,0 +1,64 @@
+@prefix svg2: <https://hiltonroscoe.com/ns/gufo/svg2#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/svg2#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-SVG 2 spine"@en ;
+    rdfs:comment """
+        Phase 1 spine for Scalable Vector Graphics (SVG) 2, W3C Candidate
+        Recommendation Snapshot, 6 October 2026
+        (https://www.w3.org/TR/2026/CR-SVG2-20261006/).
+        The pinned copy is references/CR-SVG2-20261006.html.
+
+        STOP. The catalog pin is that Candidate Recommendation. The date is
+        recorded in docs/clause-map.md. This module does not axiomatize SVG 2.
+        No domain class is declared. gUFO and markup are imported. No other
+        ontology is imported.
+
+        SVG 1.1 Second Edition, 16 August 2011, is a Recommendation in the
+        member list. It is not tracks. It is not encoded. SVG Tiny 1.2
+        (22 December 2008) and SVG 1.0 (4 September 2001) are members and
+        are not tracks. The board pin is unchanged.
+
+        Reference decisions, before any axiom. An edition string matches only
+        when it names the same document, the same edition, and the same date.
+        Appendix E.1 names one dated edition for each queue edge. The
+        bibliography URL is an undated short IRI. The entry still names the
+        dated edition, so that IRI is not a "latest version" edition.
+
+        XML 1.0 (Fifth Edition), 26 November 2008. gufo-xml1.0 models
+        "XML 1.0 Fifth Edition, 26 November 2008". The strings match.
+        T2 does not apply, so this module does not cite a different edition.
+        A stand-alone SVG file is an XML document, so T5 would be the row
+        before an axiom of that class. This repository stops before that
+        class. It does not owl:import https://hiltonroscoe.com/ns/gufo/xml#.
+
+        Namespaces in XML 1.0 (Third Edition), 8 December 2009. gufo-xmlns
+        models "Namespaces in XML 1.0 Third Edition, 8 December 2009".
+        The strings match. T2 does not apply. This repository stops before
+        a namespace class. It does not owl:import
+        https://hiltonroscoe.com/ns/gufo/xmlns#.
+
+        XML Linking Language (XLink) Version 1.1, 6 May 2010. gufo-xlink11
+        models "XML Linking Language (XLink) Version 1.1, 6 May 2010".
+        The strings match. T2 does not apply. This repository stops before
+        a link class. It does not owl:import
+        https://hiltonroscoe.com/ns/gufo/xlink#.
+
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        svg2:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+        Do not paste specification text.
+    """@en .
+
+svg2:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .
