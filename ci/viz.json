@@ -1,0 +1,6 @@
+{
+  "title": "gufo-svg2",
+  "modules": {
+    "foundational": "foundational.ttl"
+  }
+}
